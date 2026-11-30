@@ -108,3 +108,16 @@ Sul sito di prova esiste un docente di esempio ("Elena Esempio", utente `docente
 L'academy di Influencee deve essere terminata e messa online lunedì 23/11; sabato e domenica non si lavora. I pagamenti passano dallo
 Stripe di Partidea (plugin ufficiale WooCommerce Stripe Payment Gateway, chiavi live solo nelle sue impostazioni). Il piano di lunedì,
 con chi fa cosa (io, tu, altri), è nel doc "Piano di lunedì: Academy Influencee"; i passaggi tecnici sono in `docs/MESSA-ONLINE.md`.
+
+## Specialty: aggiornamento del 28/11/2026
+Arrivato dal cliente (call), da riflettere nell'academy di Specialty. Il plugin non cambia: cambiano configurazione, tema e contenuti.
+
+- **Piattaforma in abbonamento.** Nessun acquisto singolo: per Specialty il modulo "Acquisto singolo" resta spento (nessun prezzo di vendita sui corsi, nessun carrello). Si accende solo "Abbonamento". Motivo: entrate ricorrenti e segnale di interesse più ampio.
+- **Principio guida:** l'Academy alimenta la Specialty, non la sostituisce. Testi del tema coerenti (home: abbonamento al centro).
+- **Contenuti:** corsi registrati, guide e quiz (moduli `guides` e `quiz`, versione 1.1.0), chat con i formatori, più una sessione di group coaching ogni due settimane con i fondatori.
+- **Terminologia:** nei testi pubblici di Specialty si dice "formatori" (non "docenti"): lo fa il tema `academy-specialty`, il plugin resta neutro. La riga "I docenti si chiamano docenti" sopra vale per Influencee.
+
+### Da confermare nella prossima call (non sviluppare prima)
+1. **Incasso e fatturazione.** Proposta: incasso sul PayPal Business di Filomena (regime ordinario, quindi IVA ordinaria); i fondatori fatturano a Filomena la consulenza e lei li paga. Attenzione: la decisione del progetto per l'abbonamento è Stripe (Checkout, Customer Portal, webhook) e il piano precedente prevedeva lo Stripe di Partidea. PayPal per gli abbonamenti non esiste nel plugin: sarebbe un modulo nuovo e un cambio di una decisione della sezione 2. Alternativa che non cambia nulla nel plugin: un account Stripe intestato a Filomena. Il plugin non emette fatture: la fattura al cliente finale la emette chi incassa.
+2. **Group coaching.** Sessioni ogni due settimane con i fondatori: oggi sono un servizio fuori dalla piattaforma (link e calendario comunicati agli abbonati). Una sezione "Sessioni" nel menu (calendario, link alla videochiamata, registrazioni) sarebbe un modulo nuovo (nei moduli futuri compare come "webinar"): da decidere se serve.
+3. **Prezzo dell'abbonamento** e durata (mensile, annuale): non deciso.
